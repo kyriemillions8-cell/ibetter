@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IBETTER TECH</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: #ffffff;
+  color: #222;
+  line-height: 1.6;
+}
+
+nav {
+  background: #fff;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+nav h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+}
+
+.hero {
+  background: #f5f5f5;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 80px 40px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+h3 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 15px;
+  background: #fff;
+}
+
+.gray {
+  background: #f8f8f8;
+}
+
+.values span {
+  display: inline-block;
+  padding: 12px 25px;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  margin: 10px;
+  font-weight: bold;
+  background: white;
+}
+
+.contact {
+  background: #000;
+  color: white;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+}
+
+  </style>
+</head>
+<body>  <nav>
+    <h1>IBETTER TECH</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#values">Values</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>  <section class="hero">
+    <h2>Empowering Skills.<br>Transforming Futures.</h2>
+    <p>
+      IBetter Tech is a digital training company helping youth, entrepreneurs,
+      and professionals gain practical digital skills for success.
+    </p>
+    <a href="#contact" class="btn">Contact Us</a>
+  </section>  <section id="about">
+    <div class="container">
+      <h3>About Us</h3>
+      <p>
+        IBetter Tech is a forward-thinking digital training company dedicated to
+        equipping individuals with practical and in-demand digital skills.
+        Through hands-on training and real-world projects, we help students
+        build careers, grow businesses, and create impactful digital content.
+      </p>
+    </div>
+  </section>  <section class="gray">
+    <div class="container grid">
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>
+          To become a leading digital skills training hub in Zimbabwe and beyond.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>
+          To provide high-quality, accessible, and practical digital training.
+        </p>
+      </div>
+    </div>
+  </section>  <section id="services">
+    <div class="container">
+      <h3>Our Services</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>Graphic Design Training</h4>
+          <p>Learn flyers, logos, posters, branding and social media design.</p>
+        </div>
+        <div class="card">
+          <h4>Video Editing Training</h4>
+          <p>Master video storytelling using modern editing tools.</p>
+        </div>
+        <div class="card">
+          <h4>Social Media Management</h4>
+          <p>Build brands online through content and audience engagement.</p>
+        </div>
+      </div>
+    </div>
+  </section>  <section id="values" class="gray">
+    <div class="container values" style="text-align:center;">
+      <h3>Our Values</h3>
+      <span>Excellence</span>
+      <span>Innovation</span>
+      <span>Creativity</span>
+      <span>Integrity</span>
+      <span>Empowerment</span>
+    </div>
+  </section>  <section id="contact" class="contact">
+    <div class="container">
+      <h3>Get In Touch</h3>
+      <p>📍 44 Samora Avenue, Harare, Zimbabwe</p>
+      <p>📞 0778 561 663</p>
+      <p>📱 Follow us on all platforms: @churchboy</p>
+    </div>
+  </section>  <footer>
+    © 2026 IBetter Tech. All Rights Reserved.
+  </footer>  <script>
+    // Smooth welcome message
+    window.addEventListener("load", function () {
+      console.log("IBETTER TECH Website Loaded Successfully");
+    });
+
+    // Contact button interaction
+    const contactBtn = document.querySelector(".btn");
+
+    if (contactBtn) {
+      contactBtn.addEventListener("click", function () {
+        alert("Welcome to IBetter Tech! Reach us on 0778 561 663");
+      });
+    }
+
+    // Simple navbar active effect
+    const navLinks = document.querySelectorAll("nav ul li a");
+
+    navLinks.forEach(link => {
+      link.addEventListener("click", function () {
+        navLinks.forEach(item => item.style.color = "#222");
+        this.style.color = "#555";
+      });
+    });
+  </script></body>
+</html>
